@@ -1,16 +1,9 @@
-# 이치수 (Chisu Lee)
-
-**AI·컴퓨터 비전 엔지니어**를 준비하는 한국교통대학교 소프트웨어학과 학부생입니다.
-
-검출 모델 하나를 쓸 수 있게 만드는 전 과정을 직접 거쳐 봤습니다. 데이터를 모아 라벨링하고, 학습시켜 평가하고, 실제 PC에서 실시간으로 돌아가는 앱에 넣고, 팀 서비스의 추론 서버로 연결하는 일입니다.
-
 ## 데이터에서 배포까지
 
-```
- 데이터 수집·라벨링 ──▶ 학습·평가 ──▶ 추론 최적화·배포 ──▶ 서비스 연동
- └── Local-Auto-Image-Labeling ──┘      DetectView           Face Pass AI 서버
-        (10클래스 검출 모델)          (실시간 검출 앱)        (캡스톤, 얼굴 인식)
-```
+| 데이터 수집·라벨링 → 학습·평가 | → 추론 최적화·배포 | → 서비스 연동 |
+| --- | --- | --- |
+| [Local-Auto-Image-Labeling](https://github.com/Ch2Su/Local-Auto-Image-Labeling) | [DetectView](https://github.com/Ch2Su/DetectView) | Face Pass AI 서버 |
+| 10클래스 검출 모델 | 실시간 검출 앱 | 캡스톤, 얼굴 인식 |
 
 Local-Auto-Image-Labeling에서 만든 검출 모델이 DetectView에 들어갑니다. 캡스톤에서는 같은 방식의 평가를 얼굴 위조 판별 모델에 적용했습니다.
 
