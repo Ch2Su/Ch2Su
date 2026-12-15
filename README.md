@@ -6,7 +6,7 @@
 
 ## 프로젝트
 
-- **[DetectView](https://github.com/Ch2Su/DetectView)** · 개인 (GUI프로그래밍 수업의 자유 주제 과제에서 출발)
+- **[DetectView](https://github.com/Ch2Su/DetectView)** · 개인 (수업의 자유 주제 과제에서 출발)
   - 동영상·웹캠·화면에서 실시간으로 객체를 검출하고 CCTV의 정지 차량을 찾는 Windows 앱. C#, ONNX Runtime, TensorRT
   - 내 역할: 기획, 모델 학습, 설계 결정, 측정·검증
 - **[Local-Auto-Image-Labeling](https://github.com/Ch2Su/Local-Auto-Image-Labeling)** · 개인
@@ -15,7 +15,7 @@
 - **[charchat-lab](https://github.com/Ch2Su/charchat-lab)** · 개인
   - LLM 채팅 서비스의 프롬프트 조립·기억·캐시·검수를 구현하고 계측하는 실험실. Python, FastAPI
   - 내 역할: 기획, 실험 설계
-- **[EFTJourney](https://github.com/Ch2Su/EFTJourney)** · 개인 (연구 중)
+- **[EFTJourney](https://github.com/Ch2Su/EFTJourney)** · 개인
   - 게임 로그와 녹화 영상에서 이동 경로를 복원. 장소 인식 모델 ONNX 추론
   - 내 역할: 기획, 조사, 평가
 - **Face Pass AI 서버 (팀 저장소, 비공개)** · 캡스톤디자인 (팀 4명)
