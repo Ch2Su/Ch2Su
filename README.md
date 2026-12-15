@@ -57,7 +57,3 @@ Local-Auto-Image-Labeling에서 만든 검출 모델이 DetectView에 들어갑�
 ## 일하는 방식
 
 프로젝트의 코드는 대부분 AI 코딩 에이전트(Claude Code)와 함께 작성했고, 커밋 기록에 그대로 남아 있습니다. 제가 맡은 것은 무엇을 만들지 정하는 일, 데이터를 모으고 검수하는 일, 실험을 설계하고 결과를 읽어 다음 방향을 정하는 일, 실제 기기에서 확인하는 일입니다. 공개한 저장소마다 README의 "내 역할" 절에 나눠 적었습니다.
-
-## 연락
-
-- LinkedIn: [chisu-lee](https://www.linkedin.com/in/chisu-lee-8b3918213)
