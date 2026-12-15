@@ -6,7 +6,7 @@
 
 ## 프로젝트
 
-- **[DetectView](https://github.com/Ch2Su/DetectView)** · 개인 (학교 과제에서 출발)
+- **[DetectView](https://github.com/Ch2Su/DetectView)** · 개인 (GUI프로그래밍 수업의 자유 주제 과제에서 출발)
   - 동영상·웹캠·화면에서 실시간으로 객체를 검출하고 CCTV의 정지 차량을 찾는 Windows 앱. C#, ONNX Runtime, TensorRT
   - 내 역할: 기획, 모델 학습, 설계 결정, 측정·검증
 - **[Local-Auto-Image-Labeling](https://github.com/Ch2Su/Local-Auto-Image-Labeling)** · 개인
