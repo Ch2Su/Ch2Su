@@ -1,9 +1,3 @@
-## 데이터에서 배포까지
-
-1. **데이터 수집·라벨링, 학습·평가**: [Local-Auto-Image-Labeling](https://github.com/Ch2Su/Local-Auto-Image-Labeling)에서 10클래스 검출 모델을 만듭니다.
-2. **추론 최적화·배포**: 그 모델을 [DetectView](https://github.com/Ch2Su/DetectView)에 넣어 실시간으로 돌립니다.
-3. **서비스 연동**: 캡스톤 Face Pass의 AI 서버에서는 같은 방식의 평가를 얼굴 위조 판별 모델에 적용했습니다.
-
 ## 프로젝트
 
 - **[DetectView](https://github.com/Ch2Su/DetectView)** · 개인 (수업의 자유 주제 과제에서 출발)
