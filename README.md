@@ -1,16 +1,24 @@
-## 프로젝트
+<h2 align="center">Hi there 👋</h2>
 
-- **[DetectView](https://github.com/Ch2Su/DetectView)**
-  - 동영상·웹캠·화면에서 실시간으로 객체를 검출하고 CCTV의 정지 차량을 찾는 Windows 앱. C#, ONNX Runtime, TensorRT
-- **[Local-Auto-Image-Labeling](https://github.com/Ch2Su/Local-Auto-Image-Labeling)**
-  - 자동 라벨 → 웹 검수 → 재학습을 반복하는 로컬 라벨링 파이프라인. Python, YOLO26, SAM 2.1, FastAPI
-- **[EFTJourney](https://github.com/Ch2Su/EFTJourney)**
-  - 게임 로그와 녹화 영상에서 이동 경로를 복원. 장소 인식 모델 ONNX 추론
+<p align="center">
+  I'm interested in computer vision and machine learning.<br>
+  I mainly build image and video analysis tools with Python and C#.
+</p>
 
-## 기술
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cs,pytorch,opencv,dotnet,fastapi,flutter,git&amp;theme=dark" width="368" alt="Python, C#, PyTorch, OpenCV, .NET, FastAPI, Flutter, Git">
+</p>
 
-- **모델·학습**: PyTorch, Ultralytics YOLO26, SAM 2.1, ArcFace, SCRFD, MiniFASNet
-- **추론·배포**: ONNX Runtime, TensorRT, DirectML, NPU 양자화
-- **영상 처리**: OpenCV (특징점 매칭, 호모그래피), 객체 추적, 타일 추론
-- **언어**: Python, C#, Dart
-- **서버·도구**: FastAPI, SQLite, pytest, GitHub Actions
+### Projects
+
+**[DetectView](https://github.com/Ch2Su/DetectView)** · `C#` `ONNX Runtime` `TensorRT`<br>
+A Windows application for real-time object detection and stopped vehicle monitoring.
+
+**[Local-Auto-Image-Labeling](https://github.com/Ch2Su/Local-Auto-Image-Labeling)** · `Python` `YOLO`<br>
+A local image annotation tool with automatic labeling, manual review, and model retraining.
+
+**[EFTJourney](https://github.com/Ch2Su/EFTJourney)** · `Python` `ONNX`<br>
+Reconstructs and visualizes player movement across raids in Escape from Tarkov.
+
+**[charchat-lab](https://github.com/Ch2Su/charchat-lab)** · `Python` `LLM`<br>
+An experimental playground for LLM-powered character chat, memory management, and prompt caching.
