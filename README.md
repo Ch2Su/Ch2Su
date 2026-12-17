@@ -6,9 +6,6 @@
 - **[Local-Auto-Image-Labeling](https://github.com/Ch2Su/Local-Auto-Image-Labeling)** · 개인
   - 자동 라벨 → 웹 검수 → 재학습을 반복하는 로컬 라벨링 파이프라인. Python, YOLO26, SAM 2.1, FastAPI
   - 내 역할: 기획, 데이터 수집·검수, 라벨 기준, 실험 판단
-- **[charchat-lab](https://github.com/Ch2Su/charchat-lab)** · 개인
-  - LLM 채팅 서비스의 프롬프트 조립·기억·캐시·검수를 구현하고 계측하는 실험실. Python, FastAPI
-  - 내 역할: 기획, 실험 설계
 - **[EFTJourney](https://github.com/Ch2Su/EFTJourney)** · 개인
   - 게임 로그와 녹화 영상에서 이동 경로를 복원. 장소 인식 모델 ONNX 추론
   - 내 역할: 기획, 조사, 평가
