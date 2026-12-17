@@ -19,8 +19,6 @@
   - 학교 앱을 Flutter로 개선. 교통·학식 탭과 팀 통합
   - 내 역할: 원본 분석, 교통·학식 탭, 4명 파트 통합
 
-캡스톤디자인과 팀 프로젝트는 팀원의 코드가 함께 있는 팀 저장소라 공개하지 않고, 제 역할과 결과만 적었습니다.
-
 ## 주요 작업
 
 **데이터와 평가** · [Local-Auto-Image-Labeling](https://github.com/Ch2Su/Local-Auto-Image-Labeling)
